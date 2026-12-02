@@ -554,7 +554,7 @@ export const PROYECTOS_DATA = [
 export const HERRAMIENTAS_DATA = [
   {
     Id: 6,
-    Tipo: "RPA",
+    Tipo: "RPA & Automatización",
     DescripcionCategoria:
       "Automatización robótica de procesos corporativos y flujos en la nube",
     Herramientas: [
@@ -563,6 +563,17 @@ export const HERRAMIENTAS_DATA = [
         Nombre: "Power Automate",
         Src: "/Images/Herramientas/power-automate.svg",
       },
+      { Nombre: "n8n", Src: "/Images/Herramientas/n8n.png" },
+    ],
+  },
+  {
+    Id: 7,
+    Tipo: "IA",
+    DescripcionCategoria:
+      "Modelos de lenguaje, agentes inteligentes y asistencia de desarrollo con inteligencia artificial",
+    Herramientas: [
+      { Nombre: "Claude", Src: "/Images/Herramientas/claude.png" },
+      { Nombre: "Claude Code", Src: "/Images/Herramientas/claude-code.png" },
     ],
   },
   {
@@ -612,6 +623,8 @@ export const HERRAMIENTAS_DATA = [
       { Nombre: "GitHub", Src: "/Images/Herramientas/github_light.svg" },
       { Nombre: "Netlify", Src: "/Images/Herramientas/netlify.svg" },
       { Nombre: "Postman", Src: "/Images/Herramientas/postman.svg" },
+      { Nombre: "Dokploy", Src: "/Images/Herramientas/dokploy.svg" },
+      { Nombre: "Docker", Src: "/Images/Herramientas/docker.png" },
     ],
   },
   {

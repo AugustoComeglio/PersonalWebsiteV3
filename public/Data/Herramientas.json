@@ -10,6 +10,24 @@
       {
         "Nombre": "Power Automate",
         "Src": "/Images/Herramientas/power-automate.svg"
+      },
+      {
+        "Nombre": "n8n",
+        "Src": "/Images/Herramientas/n8n.png"
+      }
+    ]
+  },
+  {
+    "Id": 7,
+    "Tipo": "IA",
+    "Herramientas": [
+      {
+        "Nombre": "Claude",
+        "Src": "/Images/Herramientas/claude.png"
+      },
+      {
+        "Nombre": "Claude Code",
+        "Src": "/Images/Herramientas/claude-code.png"
       }
     ]
   },
@@ -104,6 +122,14 @@
       {
         "Nombre": "Postman",
         "Src": "/Images/Herramientas/postman.svg"
+      },
+      {
+        "Nombre": "Dokploy",
+        "Src": "/Images/Herramientas/dokploy.svg"
+      },
+      {
+        "Nombre": "Docker",
+        "Src": "/Images/Herramientas/docker.png"
       }
     ]
   },
